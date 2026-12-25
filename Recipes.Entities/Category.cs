@@ -5,7 +5,7 @@ using System.Text;
 using System.Threading.Tasks;
 using System.ComponentModel.DataAnnotations;
 
-namespace DAL.Models
+namespace Recipes.Entities
 {
     public class Category
     {

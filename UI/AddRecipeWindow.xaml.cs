@@ -12,7 +12,7 @@ using System.Windows.Media;
 using System.Windows.Media.Imaging;
 using System.Windows.Shapes;
 using BL;
-using DAL.Models;
+using Recipes.Entities;
 
 namespace UI
 {

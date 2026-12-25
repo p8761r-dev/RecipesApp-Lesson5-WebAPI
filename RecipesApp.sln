@@ -5,11 +5,15 @@ VisualStudioVersion = 17.10.35013.160
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "RecipesApp", "RecipesApp\RecipesApp.csproj", "{7EB02DB1-BE81-444E-9A66-FA2640FE6203}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DAL", "DAL\DAL.csproj", "{E00D5EA2-F884-4459-917F-181ECE391D90}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "DAL", "DAL\DAL.csproj", "{E00D5EA2-F884-4459-917F-181ECE391D90}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BL", "BL\BL.csproj", "{C08AB884-9D54-4B0A-83CA-56630BC7294D}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BL", "BL\BL.csproj", "{C08AB884-9D54-4B0A-83CA-56630BC7294D}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UI", "UI\UI.csproj", "{7027BD71-D5D7-4094-9520-BC89031FEF03}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "UI", "UI\UI.csproj", "{7027BD71-D5D7-4094-9520-BC89031FEF03}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Recipes.Entities", "Recipes.Entities\Recipes.Entities.csproj", "{E791DE30-AE62-47E0-8D4D-168C3A4FAF22}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Recipes.WebAPI", "Recipes.WebAPI\Recipes.WebAPI.csproj", "{D82C6168-6877-4B4C-B3A5-96A77B828A91}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -33,6 +37,14 @@ Global
 		{7027BD71-D5D7-4094-9520-BC89031FEF03}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{7027BD71-D5D7-4094-9520-BC89031FEF03}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{7027BD71-D5D7-4094-9520-BC89031FEF03}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E791DE30-AE62-47E0-8D4D-168C3A4FAF22}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E791DE30-AE62-47E0-8D4D-168C3A4FAF22}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E791DE30-AE62-47E0-8D4D-168C3A4FAF22}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E791DE30-AE62-47E0-8D4D-168C3A4FAF22}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D82C6168-6877-4B4C-B3A5-96A77B828A91}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D82C6168-6877-4B4C-B3A5-96A77B828A91}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D82C6168-6877-4B4C-B3A5-96A77B828A91}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D82C6168-6877-4B4C-B3A5-96A77B828A91}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

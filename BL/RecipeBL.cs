@@ -4,7 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using DAL;
-using DAL.Models;
+using Recipes.Entities;
 
 namespace BL
 {
@@ -20,6 +20,21 @@ namespace BL
         public void AddNew(Recipe newRecipe)
         {
             _recipeDal.AddNew(newRecipe);
+        }
+
+        public Recipe? GetById(int id)
+        {
+            return _recipeDal.GetById(id);
+        }
+
+        public bool Update(Recipe recipe)
+        {
+            return _recipeDal.Update(recipe);
+        }
+
+        public bool Delete(int id)
+        {
+            return _recipeDal.Delete(id);
         }
     }
 }
